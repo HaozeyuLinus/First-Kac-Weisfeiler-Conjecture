@@ -1,0 +1,18 @@
+Sec12 p=5 e=0 d=1 dim=5 correction=3 Hessian rank=1 power columns=5
+Sec12 p=5 e=0 d=2 dim=25 correction=1 Hessian rank=2 power columns=75
+Sec12 p=5 e=1 d=1 dim=25 correction=3 Hessian rank=1 power columns=75
+Sec12 p=5 e=1 d=2 dim=125 correction=1 Hessian rank=2 power columns=500
+Sec12 p=5 e=2 d=1 dim=125 correction=3 Hessian rank=1 power columns=500
+Sec12 p=5 e=2 d=2 dim=625 correction=1 Hessian rank=2 power columns=3125
+Sec12 p=5 e=3 d=1 dim=625 correction=3 Hessian rank=1 power columns=3125
+Sec12 p=7 e=0 d=1 dim=7 correction=4 Hessian rank=1 power columns=7
+Sec12 p=7 e=1 d=1 dim=49 correction=4 Hessian rank=1 power columns=147
+Sec12 p=7 e=1 d=2 dim=343 correction=1 Hessian rank=2 power columns=1372
+Sec12 p=7 e=2 d=1 dim=343 correction=4 Hessian rank=1 power columns=1372
+Sec12 p=11 e=0 d=1 dim=11 correction=6 Hessian rank=1 power columns=11
+Sec12 p=11 e=1 d=1 dim=121 correction=6 Hessian rank=1 power columns=363
+Sec13 p=5 block=2 PBW degree<=15 dim=136 ranks mod t,...,t^6 = [102, 204, 306, 408, 510, 612]
+Sec13 p=5 block=4 PBW degree<=11 dim=1365 ranks mod t,...,t^6 = [1089, 2178, 3267, 4356, 5445, 6534]
+Sec13 p=7 block=4 PBW degree<=9 dim=715 ranks mod t,...,t^6 = [609, 1218, 1827, 2436, 3045, 3654]
+Sec13 p=7 block=6 PBW degree<=8 dim=3003 ranks mod t,...,t^6 = [2572, 5144, 7716, 10288, 12860, 15432]
+Sec13 p=11 block=2 PBW degree<=24 dim=325 ranks mod t,...,t^6 = [283, 566, 849, 1132, 1415, 1698]

@@ -1,0 +1,6 @@
+two-variable current p = 5 prune = False mu = 4 expansion sizes = [15, 113, 873, 2773] Casimir monomials = 8 generators needing correction = 12
+two-variable current p = 7 prune = False mu = 6 expansion sizes = [21, 200, 1954, 8682, 25928, 80376] Casimir monomials = 11 generators needing correction = 18
+two-variable current p = 5 prune = True mu = 4 expansion sizes = [15, 23, 15, 8] Casimir monomials = 8 generators needing correction = 12
+two-variable current p = 7 prune = True mu = 6 expansion sizes = [21, 32, 42, 32, 21, 11] Casimir monomials = 11 generators needing correction = 18
+two-variable current p = 11 prune = True mu = 10 expansion sizes = [33, 50, 66, 83, 99, 83, 66, 50, 33, 17] Casimir monomials = 17 generators needing correction = 30
+two-variable current p = 13 prune = True mu = 12 expansion sizes = [39, 59, 78, 98, 117, 137, 117, 98, 78, 59, 39, 20] Casimir monomials = 20 generators needing correction = 36

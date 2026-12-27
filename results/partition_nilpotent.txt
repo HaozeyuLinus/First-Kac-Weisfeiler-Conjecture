@@ -1,0 +1,14 @@
+Heisenberg partition functional over F_p[t], all words of length 0 to 5
+Tests cover reduction modulo t, ell and Lambda on ad x, and adjacent commutators.
+p=2  words=364  adjacent xs tests=142  Lambda(z s^1)=t^1  Lambda(x s^2)-Lambda(s x s^1)=t^2  PASS
+p=3  words=364  adjacent xs tests=142  Lambda(z s^2)=t^2  Lambda(x s^3)-Lambda(s x s^2)=t^3  PASS
+p=5  words=364  adjacent xs tests=142  Lambda(z s^4)=t^4  Lambda(x s^5)-Lambda(s x s^4)=t^5  PASS
+p=7  words=364  adjacent xs tests=142  Lambda(z s^6)=t^6  Lambda(x s^7)-Lambda(s x s^6)=t^7  PASS
+
+Strictly upper triangular matrices over F_p, x=sum E_(i,i+1)
+p=2  n=4  d=9  (ad x)^2(E_12)=-E_14  PBW dimension=5005  columns with lower terms=1155
+  rank=3381  rank after deleting degrees 0 and 1=3378  difference=3  rank on L=3  PASS
+p=3  n=5  d=6  (ad x)^3(E_12)=-E_15  PBW dimension=8008  columns with lower terms=3347
+  rank=6238  rank after deleting degrees 0 and 1=6232  difference=6  rank on L=6  PASS
+p=5  n=7  d=4  (ad x)^5(E_12)=-E_17  PBW dimension=12650  columns with lower terms=3929
+  rank=10496  rank after deleting degrees 0 and 1=10481  difference=15  rank on L=15  PASS

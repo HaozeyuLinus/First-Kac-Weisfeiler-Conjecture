@@ -1,0 +1,8 @@
+  explicit boundary errors -y and -4y verified
+p=5 N=4 monomials=136 tested pairs=8857
+  below 2N: 4548 symmetric products, below 3N: 8404 commutators (121 involving d)
+  nonzero errors at equality among current pairs: 2N -> 499, 3N -> 195
+  explicit boundary errors -y and -4y verified
+p=7 N=6 monomials=253 tested pairs=30598
+  below 2N: 16002 symmetric products, below 3N: 29599 commutators (238 involving d)
+  nonzero errors at equality among current pairs: 2N -> 1017, 3N -> 450

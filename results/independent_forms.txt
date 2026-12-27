@@ -1,0 +1,15 @@
+§9.1 p=5 q=(5, 25) h=5: multiplication, both partials, twist powers passed
+§9.1 p=5 q=(5, 125) h=25: multiplication, both partials, twist powers passed
+§9.1 p=5 q=(25, 125) h=5: multiplication, both partials, twist powers passed
+§9.1 p=7 q=(7, 49) h=7: multiplication, both partials, twist powers passed
+§10.1 noncoisotropic H example p=5, n=4, t=0: X_g^625(u)(0)=0
+§10.1 noncoisotropic H example p=5, n=4, t=1: X_g^625(u)(0)=0
+§10.1 noncoisotropic H example p=5, n=4, t=2: X_g^625(u)(0)=2
+§10.1 noncoisotropic H example p=5, n=4, t=3: X_g^625(u)(0)=3
+§10.1 noncoisotropic H example p=5, n=4, t=4: X_g^625(u)(0)=4
+§10.1 formal coefficient [t] X_g^625(u)(0)=1
+§11.1 p=5 heights=[1, 1, 1, 1, 1, 1, 1, 1]: 8 commuting tests, w-centrality, full diagonal pairing passed
+§11.1 p=5 heights=[2, 1, 1, 1, 1, 2, 1, 1]: 8 commuting tests, w-centrality, full diagonal pairing passed
+§11.1 p=7 heights=[1, 2, 1, 1, 1, 2, 2, 1, 1, 1, 1, 2]: 12 commuting tests, w-centrality, full diagonal pairing passed
+§11.2 p=5 r=[2, 1, 2, 2, 1, 2, 1, 1]; F_(5^8), coefficients (c,e,b2,b3)=(153236, 303088, 315103, 125970)
+§11.2 checked Y^5 and Y^25 on all 12 generator blocks, powers j=13..21, ranks of differences and powers 8, 9
