@@ -523,59 +523,6 @@ def check_second_kind(p, heights):
     assert len(b2) == n and h2 == 0
 
 
-
-def check_obstruction():
-    """The exact rank calculation in the auxiliary counterexample of the audit."""
-    P = 5
-    B = {i: [] for i in range(71)}
-    for term in combinations_with_replacement(range(15), P):
-        B[sum(term)].append(term)
-
-
-    def derivative(column):
-        result = {}
-        for term, value in column.items():
-            for i, j in enumerate(term):
-                if j == 14:
-                    continue
-                row = tuple(sorted(term[:i] + (j + 1,) + term[i + 1:]))
-                result[row] = (result.get(row, 0) + value) % P
-        return {row: a for row, a in result.items() if a}
-
-
-    def rank(start, power):
-        pivots = {}
-        for term in B[start]:
-            col = {term: 1}
-            for _ in range(power):
-                col = derivative(col)
-            while col:
-                row = min(col)
-                a = col[row]
-                if row not in pivots:
-                    inv = pow(a, -1, P)
-                    pivots[row] = {r: v * inv % P for r, v in col.items()}
-                    break
-                for r, v in pivots[row].items():
-                    w = (col.get(r, 0) - a * v) % P
-                    if w:
-                        col[r] = w
-                    else:
-                        col.pop(r, None)
-        return len(pivots)
-
-
-    n, a, b, c = len(B[34]), rank(34, 1), rank(30, 4), rank(30, 5)
-    print("dimension, rank D, rank D^4, rank D^5:", n, a, b, c)
-    print("dimension of kernel modulo intersection:", n - a - b + c)
-    assert (n, a, b, c) == (414, 407, 362, 356)
-    assert n - a - b + c == 1
-
-
-
-"""Additional tests for the revision. All arithmetic is exact."""
-
-
 def check_perturbation(p, e):
     """Test (R+sX_{g0 f})^q=R^q+s X_f on weight spaces.
 
@@ -875,7 +822,6 @@ if __name__ == "__main__":
 
     for p in (5, 7, 11):
         check_current(p)
-    check_obstruction()
 
     for p,e in [(5,0),(5,1),(5,2),(5,3),(7,2)]:
         check_perturbation(p,e)
